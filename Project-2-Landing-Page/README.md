@@ -6,10 +6,10 @@ This project focuses on creating a *structured  layout* using *Flexbox and Grid*
 ---
 
 ## 💡 Concepts Covered
-- *Flexbox:* Aligning items in header/navigation  
-- *Grid:* Structuring main content section  
-- *Typography & Colors:* Headings, paragraphs, buttons   
-- *Visual Styling:* Padding, margins, and spacing for clean layout  
+- *Flexbox:* Aligning items in header/navigation.  
+- *Grid:* Structuring main content section using grid.
+- *Typography & Colors:* Headings, paragraphs, buttons.   
+- *Visual Styling:* Padding, margins, and spacing for clean layout. 
 
 ---
 
