@@ -1,7 +1,7 @@
 # 🧱 Product Card
 
 A clean and simple _Product Card UI_ built using HTML and CSS.  
-This project helps beginners understand the _Box Model, positioning, spacing, and basic styling_ in CSS.
+This project helps beginners understand the \_Box Model, positioning, spacing, and styling in CSS.
 
 ---
 
@@ -16,6 +16,7 @@ This project helps beginners understand the _Box Model, positioning, spacing, an
 ---
 
 ## 🧩 Demo Preview
+
 ![Product Card Demo](Images\image.png)
 
 ---
